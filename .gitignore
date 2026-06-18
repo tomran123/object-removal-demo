@@ -1,0 +1,30 @@
+# Only demo/ (our own code) is tracked; third-party upstream trees are excluded.
+/lama/
+/sam3/
+
+# Model weights — too large for GitHub (multi-GB). See demo/README.md to obtain.
+demo/models/
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+
+# Generated demo outputs.
+demo/outputs/
+test_lama_*.png
+
+# Local scratch / temporary debug scripts.
+demo/_mem_check.py
+
+# Python.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments / editor / OS.
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
